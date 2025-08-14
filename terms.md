@@ -1,4 +1,4 @@
-# Conditions d’utilisation — Wasel (extrait)
+# Conditions d’utilisation — Wasel
 
 En utilisant Wasel, vous acceptez :
 - d’utiliser le service conformément aux lois en vigueur,
