@@ -19,7 +19,7 @@ Nous collectons : identifiants techniques (IG Scopes), contenu minimal des messa
 **Partage :** fournisseurs techniques (hébergement, analytics), uniquement pour le fonctionnement du service.
 
 **Vos droits (RGPD) :** accès, rectification, opposition, effacement, portabilité.  
-Contact : **privacy@ton-domaine.com** (ou formulaire).  
+Contact : **wasselsolutions@gmail.com** (ou formulaire).  
 **Suppression des données** : voir [Data Deletion](./data-deletion.md).
 
 **Sécurité :** transport chiffré (HTTPS), contrôle d’accès, minimisation.
